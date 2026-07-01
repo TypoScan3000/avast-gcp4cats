@@ -16,13 +16,13 @@ object BuildSupport {
   }
 
   lazy val micrositeSettings = Seq(
-    micrositeName := "datadog4s",
+    micrositeName := "gcp4cats",
     micrositeDescription := "Cats-friendly scala library for interacting with Google Cloud Platform",
     micrositeAuthor := "Tomas Herman",
     micrositeGithubOwner := "avast",
     micrositeGithubRepo := "gcp4cats",
     micrositeUrl := "https://avast.github.io",
-    micrositeDocumentationUrl := "api/latest/com/avast/datadog4s/",
+    micrositeDocumentationUrl := "api/latest/com/avast/gcp4cats/",
     micrositeBaseUrl := "/gcp4cats",
     micrositeFooterText := None,
     micrositeGitterChannel := false,
